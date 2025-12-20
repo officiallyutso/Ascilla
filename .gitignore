@@ -1,0 +1,6 @@
+.env
+.env.local
+.env.production
+.env.development
+node_modules
+.vscode/*
